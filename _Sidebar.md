@@ -1,6 +1,6 @@
 # Contents
 ## Introduction
-**[Home](https://github.com/TomParadise/AVPDrawingGame/wiki)**
+**[Home](https://github.com/TomParadise/AVPDrawingGame/wiki/Home)**
 
 **[Project Overview](https://github.com/TomParadise/AVPDrawingGame/wiki/Project-Overview)**
 
