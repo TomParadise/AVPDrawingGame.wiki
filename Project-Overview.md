@@ -9,7 +9,7 @@
 ***
 
 # Further detail
-Core game:
+**Core game:**
 
 1. One player in VR chooses one of many falling words to draw 
 2. Using VR controllers, they paint their creation in 3D space
@@ -18,13 +18,13 @@ Core game:
 5. Move to next round if timer runs out or on correct guess
 
 
-Additional Gamemodes:
+**Additional Gamemodes:**
 
 * Stack objects together to form the prompt instead of drawing
 * Limited resources (colours/ink)
 
 
-Dynamic Music:
+**Dynamic Music:**
 
 * More layers are added as more is drawn
 * Speeds up as timer counts down
@@ -32,7 +32,7 @@ Dynamic Music:
 * Transition from losing (timer runs out)/winning (correct guess) to next round
 
 
-Game Balance considerations:
+**Game Balance considerations:**
 
 * Timer for each round - customizable between set minimum/maximum
 * Number of rounds - customizable with a maximum
