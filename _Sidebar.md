@@ -5,3 +5,4 @@
 **[Project Overview](https://github.com/TomParadise/AVPDrawingGame/wiki/Project-Overview)**
 
 ## Blog posts
+**[Week 1](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-1)**
