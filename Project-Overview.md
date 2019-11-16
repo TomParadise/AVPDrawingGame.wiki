@@ -24,7 +24,15 @@ Additional Gamemodes:
 * Limited resources (colours/ink)
 
 
-Game Balance:
+Dynamic Music:
+
+* More layers are added as more is drawn
+* Speeds up as timer counts down
+* Some form of randomness so music across rounds is unique
+* Transition from losing (timer runs out)/winning (correct guess) to next round
+
+
+Game Balance considerations:
 
 * Timer for each round - customizable between set minimum/maximum
 * Number of rounds - customizable with a maximum
