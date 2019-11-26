@@ -7,5 +7,5 @@
 ## Blog posts
 **[Week 1](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-1)**
 
-**[Week 1](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-2)**
+**[Week 2](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-2)**
 
