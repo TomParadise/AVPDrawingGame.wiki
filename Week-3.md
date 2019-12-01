@@ -1,6 +1,6 @@
 # This Week
 
-Using the research gathered on networking in VR and Unity, this week we have decided to include networking as a stretch goal for when the core game is implemented. We feel it is realistic and feasible that we can make this project networked but believe we should focus on a non-networked implementation first in case we encounter severe issues and also to provide us with more time testing the core elements such as gameplay (i.e. draw times, placement of guessing words, etc.) and interaction (drawing, rotating image, pressing buttons in menus).
+Using the research gathered on networking in VR and Unity, this week we have decided to include networking as a stretch goal for when the core game is implemented. We feel it is realistic and feasible that we can make this project networked but believe we should focus on a non-networked implementation first in case we encounter severe issues and also to provide us with more time to test the core elements such as gameplay (i.e. draw times, placement of guessing words, etc.) and interaction (drawing, rotating your drawing, pressing buttons in menus).
 
 We have also been told that we have an additional week to work on the client pitch presentation allowing us to more time to work on the presentation content as well as the pre-production planning folder.
 
