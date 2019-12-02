@@ -12,4 +12,4 @@ Lastly, as a group, we have begun work on the pre-production planning folder and
 
 For next week we plan to finish work on the pre-production planning folder, and plan out the slides for the pitch-presentation.
 
-We will also produce a brief prototype showing how the drawing in VR will work so that we can display it during the presentation as a short video or GIF.
+Over these next two final weeks, we will also produce a brief prototype showing how the drawing in VR will work so that we can display it during the presentation as a short video or GIF.
