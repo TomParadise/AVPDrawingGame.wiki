@@ -8,8 +8,16 @@ Last week we set tasks within the team to better understand the feasibility of s
 
 2. Researching Unity VR networking - if feasible could be implemented to allow multiple players to see the drawing at different angles
 
+Research Findings:
+There are many ways to do networking in VR, but for the Oculus Quest it is more difficult as the platform has different specifications than other VR headsets due to its remote connectivity. One feasible and working way is to use a Unity plug-in called Photon (or PUN).
 
+Using Photon PUN - Photon is free and sets up a server for up to 20 players local multiplayer. The only thing that needs to be done is to create an account, state the fact that we are creating an app and they would provide a unique AppID which can be used to connect to the plug-in inside of Unity and it is all ready to go. From then what's called "rooms" that others can join can be created. So for example, if it is set up correctly, one device hosts the server, and the other clients connect to the shared Unity level inside the server.
 
+The way Photon works is different to Unity as it uses Avatars as the players and networking GameObject instead of GameObject and has some Photon specific code to update everything but generally, the other logic is the same as normal Unity.
+The only unique thing is, a script is needed that allows to set up the multiplayer (plenty of tutorials and documentation) as shown here https://doc.photonengine.com/en-us/pun/current/getting-started/pun-intro or simply just YouTube tutorial series like https://www.youtube.com/watch?v=fbk_SIhbjDc  (creating a room), https://www.youtube.com/watch?v=Er0eqEbbQqg&t=1s (using avatars/ game objects in a room)
+A good example of all of this working together is a complete Unity project (game) similar to a sample project that the team can look at and see how it is done. Link: https://github.com/quintesse/PlayoVR
+
+Another thing to note, Oculus Avatars SDK does not work on Quest.
 
 3. Researching similarly social VR games (one player in VR while others interact outside of VR) - what works well/how is it already being done
 
