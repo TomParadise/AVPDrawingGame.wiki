@@ -16,3 +16,4 @@ This week we finished our pre-production planning document and presented our pit
 
 For next week, we will further discuss how to incorporate the client feedback into our project and begin implementing it into our designs and plans.
 
+We will also continue feasibility testing on the core components and continue to refine the VR drawing.
