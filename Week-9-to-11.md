@@ -10,6 +10,10 @@ Before the Christmas break, we received feedback from Limina to gather research 
 
 This may conflict with our plans for audio and music in the game. This could be overcome by including a mute option.
 
+* Young children (under 8 years old)  may not understand certain words or phrases to draw, i.e. 'Eiffel Tower' - We plan to overcome this as a stretch goal by including a 'child accessibility' word bank with simpler prompts.
+
+Another issue with young children playing is that the VR headset itself may not fit comfortably. The only way we can overcome this is by including an age restriction on being the player in VR. Young children could still take part in guessing the prompts.
+
 ***
 
 # Next Week
