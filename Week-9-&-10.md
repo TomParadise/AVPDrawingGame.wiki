@@ -1,4 +1,4 @@
-# This Week
+# Findings from the break
 
 Before the Christmas break, we received feedback from Limina to gather research through family and friends by observing the social interactions during pictionary and charades
 
@@ -17,7 +17,3 @@ Another issue with young children playing is that the VR headset itself may not 
 * Competitiveness - We found that groups of family and friends can become very competitive over trying to correctly guess their teammate's prompt.
 
 We can incorporate this into our game by creating an in-depth scoring system that takes into account many factors such as time remaining on each guess, how many prompts guessed, streaks, players in team, whether child-mode is enabled etc.
-
-***
-
-# Next Week
