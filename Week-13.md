@@ -12,4 +12,4 @@
 
 * Create assets for desert environment
 * Implement score system and correct guess
-* Add colour picking to pallete
+* Add colour picking to palette
