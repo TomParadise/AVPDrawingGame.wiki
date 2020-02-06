@@ -11,5 +11,6 @@
 # Next Week
 
 * Create assets for desert environment
+* Create environments
 * Implement score system and correct guess
-* Add colour picking to palette
+* Add colour picking to palette + Brush size choice
