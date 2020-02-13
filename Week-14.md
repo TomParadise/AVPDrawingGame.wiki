@@ -4,6 +4,16 @@ This week we added functionality to the paint palette and implemented solutions 
 
 We also planned out and added to our GitHub Project board so that we have clear goals and tasks that are needed going forward.
 
+Lastly, we started implementing a brush width menu to allow the player to change their brush size while playing.
+
 ***
 
 # Next Week
+
+Aims for next week:
+
+* Forest environment completed
+* Brush width menu implemented
+* Main menu system 
+* Word bank progress (breaking up to suitable 3D drawing words and Environment banks)
+* Score system 
