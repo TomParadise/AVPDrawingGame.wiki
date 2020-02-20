@@ -14,4 +14,5 @@ Our in-progress presentation is on the 12th March, 3 weeks from now. So, we will
 
 For next week:
 
+* Use the profiler with Rift S to help optimise the FPS
 * 
