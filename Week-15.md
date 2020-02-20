@@ -9,3 +9,9 @@ In the session, we attempted installing the Oculus app on the desktop to try out
 ***
 
 # Next Week
+
+Our in-progress presentation is on the 12th March, 3 weeks from now. So, we will work towards implementing features and fixing issues to get our project to a stable point in time for the presentation date.
+
+For next week:
+
+* 
