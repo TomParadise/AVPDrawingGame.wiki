@@ -29,3 +29,7 @@
 
 **[Week 15](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-15)**
 
+**[Week 16](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-16)**
+
+**[Week 17](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-17)**
+
