@@ -12,7 +12,7 @@ Next week is the progress presentation so we will prepare a demo/showcase of our
 
 For next week, we will implement:
 
-* The word shower/wall
+* The word shower/wall (add more words for each theme and separate into similarity)
 * A menu system to transition to gameplay scene (play - select theme/environment, options, quit)
 * Word guessing & scoring (in-game button to press that moves onto next round, score based on time remaining)
 * Round system & timer (multiple rounds with a set time each round - correct guess moves onto next round & gives points, not guessing correctly in the set time moves onto next round and gives no points)
