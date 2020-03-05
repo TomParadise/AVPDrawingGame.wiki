@@ -10,3 +10,4 @@ Drawing button input - in order to enable the drawing, the player has to press a
 
 # Over the break
 
+Consider Limina's feedback on investigating social interaction between friends and family when playing party games and discuss findings.
