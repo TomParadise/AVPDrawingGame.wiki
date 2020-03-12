@@ -1,0 +1,16 @@
+# This Week
+
+This week we implemented a new system for creating trails through particle systems with trails instead of directly using the trail renderer. This removed the frame rate issue and allows us to move forward. Also, we have implemented a round system with a timer and guess button. Implementation has begun on a new forest environment scene as well as the word shower and audio and sound effects through FMOD events.
+
+This week we had a discussion with Luke and Jack and received general feedback on the project.
+
+***
+
+# Next Week
+
+Issues to fix:
+* When drawing, the trails occasionally connect together.
+* Trail z ordering
+* Complete forest scene
+* Complete word bank and word shower/wall
+* Implement menu scene with transitions
