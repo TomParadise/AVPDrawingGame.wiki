@@ -14,3 +14,6 @@ Issues to fix:
 * Complete forest scene
 * Complete word bank and word shower/wall
 * Implement menu scene with transitions
+* More audio (menu music, button sounds etc.)
+* Desert scene
+* Assets for buttons, timers etc.
