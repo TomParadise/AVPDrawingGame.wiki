@@ -11,3 +11,5 @@ Lastly, we have begun further research into networking and how we would implemen
 ***
 
 # Next Week
+
+For next week we will continue general development for systems such as the menus and environments and will complete the word bank system and aim to implement an off-screen indicator to direct the player to the buttons so that progression is clearer and more easily understandable.
