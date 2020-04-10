@@ -41,3 +41,5 @@
 
 **[Week 21](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-21)**
 
+**[Week 22](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-22)**
+
