@@ -14,4 +14,6 @@ Lastly, we finished the creation and implementation of the final required assets
 
 For next week we will touch up and finish the environments and continue exploring networking details so that we can sufficiently explain how it will work in the presentation
 
-We will also revamp the assets to add more details and make the environments more interesting and immersive
+We will also revamp the assets to add more details and make the environments more interesting and immersive.
+
+Lastly, we will continue working on the menu system and scene, finishing the implementation and sorting out the problems we have encountered over the last week.
