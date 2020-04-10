@@ -6,6 +6,10 @@ We also researched into networking and the steps we would need to take to implem
 
 *
 
+Lastly, we finished the creation and implementation of the final required assets - i.e. Blackboard, monitors.
+
 ***
 
 # Next Week
+
+For next week we will touch up and finish the environments and continue exploring networking details so that we can sufficiently explain how it will work in the presentation
