@@ -4,7 +4,12 @@ This week we made progress on the menu system, adding the transition to gameplay
 
 We also researched into networking and the steps we would need to take to implement online multiplayer:
 
-*
+* Install Photon Unity Package.
+* Register a Photon Server online - the free server can host up to 20 players at the same time.
+* Connect the Photon plugin to the server. Run one instance as the server host and others as clients.
+* Oculus Quest Avatars SDK does not work, therefore custom Avatars need to be implemented.
+* All GameObjects with an Update function will include a Networked Game Object script that sends events to the Photon manager and updates the clients.
+* Add the Photon Voice Chat Plugin from the Asset Store and configure it to work with the clients.
 
 Lastly, we finished the creation and implementation of the final required assets - i.e. Blackboard, monitors.
 
