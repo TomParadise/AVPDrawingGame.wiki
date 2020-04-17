@@ -22,3 +22,4 @@ Here is a list of everything we want to work on going forward:
 * test everything on the Quest to make sure it is smooth
 * decorate menu scene
 * Pre-production planning folder - add more
+* Make Draw It! logo
