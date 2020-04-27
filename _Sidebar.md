@@ -45,3 +45,4 @@
 
 **[Week 23](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-23)**
 
+**[Week 24](https://github.com/TomParadise/AVPDrawingGame/wiki/Week-24)**
