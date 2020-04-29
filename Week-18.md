@@ -10,6 +10,8 @@ This week we had a discussion with Luke and Jack and received general feedback o
 * Tutorialisation for first time players
 * Environments
 
+These issues have been noted down as feedback and added to our project board to be dealt with.
+
 ***
 
 # Next Week
