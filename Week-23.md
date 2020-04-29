@@ -10,16 +10,17 @@ For next week we will go over the project, fixing any bugs/ making slight adjust
 
 Here is a list of everything we want to work on going forward:
 
-* button placements
-* wordbank placements
-* rotate wordbank behind player
+* button placement adjustment
+* wordbank placement adjustment
+* rotate wordbank behind player / or turn off when the round starts
 * finish GDD
 * presentation slides
-* make desert scene
+* re-make the desert scene
 * menu - options volume buttons, play game options for rounds and timer
-* audio
-* add models in
+* dynamic audio integration
+* add additional models in
 * test everything on the Quest to make sure it is smooth
+* create a build for the final hand-in
 * decorate menu scene
-* Pre-production planning folder - add more
-* Make Draw It! logo
+* Pre-production planning folder - review
+* Review and integrate Draw It! logo into the project
