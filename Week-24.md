@@ -8,9 +8,9 @@ What we have added/fixed/changed:
 * chalkboard assets for the word bank and timer/score
 * chalk score tally and chalk piece interaction
 * button placements
-* volume sliders
+* volume slider integration
 * gameplay menu that shows up after all rounds
-* gameplay options
+* gameplay options integration
 
 ***
 
