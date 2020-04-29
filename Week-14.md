@@ -4,6 +4,8 @@ This week we added functionality to the paint palette and implemented solutions 
 
 We also planned out and added to our GitHub Project board so that we have clear goals and tasks that are needed going forward.
 
+The project board is used to assign different tasks to team members and keep track of what needs to be done. It can be found in the Projects tab on GitHub.
+
 Lastly, we started implementing a brush width menu to allow the player to change their brush size while playing.
 
 ***
