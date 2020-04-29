@@ -11,6 +11,7 @@ What we have added/fixed/changed:
 * volume slider integration
 * gameplay menu that shows up after all rounds
 * gameplay options integration
+* audio implementations - music loops, sfx oneshots/loops
 
 ***
 
