@@ -2,9 +2,9 @@
 
 This week we have decided to fix the frame rate issue by creating our own trail so we are researching into how to approach it and where to begin.
 
-A custom trail rendering method using an emitted "invisible" particle and a trail behind is was found a suitable replacement to the default trail system. It eliminated the FPS issues and allowed for multiple colours to be used seamlessly. 
+A custom trail rendering method using an emitted "invisible" particle and a trail behind is was found a suitable replacement to the default trail system. It would eliminate the FPS issues and allow for multiple colours to be used seamlessly. 
 
-Also, we have formed environments using the assets and started work on new assets for additional themes.
+Also, we have formed environments using the assets we had created and started work on new assets for additional themes.
 
 ***
 
