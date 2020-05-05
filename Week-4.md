@@ -4,8 +4,6 @@ This week we have been working towards our presentation by planning out what is 
 
 Lastly, we have worked towards a prototype to include in the presentation as a video showcasing a basic implementation of how the drawing will look/work/feel in VR.
 
-[![YouTube Video](https://img.youtube.com/vi/GJdhEaNu7hY/0.jpg)](https://drive.google.com/file/d/1ORL0r6EmEt2nwIAM4b5WgInLwGOOrYgr/view)
-
 ***
 
 # Next Week
